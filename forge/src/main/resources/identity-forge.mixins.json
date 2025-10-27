@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_17",
+  "package": "draylar.identity.forge.mixin",
+  "plugin": "draylar.identity.forge.mixin.IdentityMixinPlugin",
+  "mixins": [
+    "WitherEntityMixin",
+    "BjornCompatMixin"
+
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
